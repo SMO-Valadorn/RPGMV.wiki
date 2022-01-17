@@ -1,4 +1,4 @@
-# Achievements
+# ACHIEVEMENTS' EDITOR
 In order to use this plugin it's required **RPGMaker 1.6.1** or above
 
 
