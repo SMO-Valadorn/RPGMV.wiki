@@ -2,7 +2,7 @@
 In order to use this plugin it's required **RPGMaker 1.6.1** or above
 
 
-## Achievenator and Editor Activation
+## Achievenator Enable
 This is the window where you can select which editor you wanna use right now, here's a quick guide to activate it.
 
  * First activate the "In-Game Editor" parameter;
